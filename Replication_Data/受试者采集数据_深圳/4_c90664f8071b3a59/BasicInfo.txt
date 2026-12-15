@@ -1,0 +1,9 @@
+路径初始化时间：2025-01-10 16:48:10
+机器码：OCEANSHEN
+受试者中文名：c90664f8071b3a59
+受试者英文名：c90664f8071b3a59
+设备型号：83DF (LENOVO)
+显卡信息：NVIDIA GeForce RTX 4070 Laptop GPU
+处理器信息：Intel(R) Core(TM) i9-14900HX
+
+[隐私保护] 受试者姓名已替换为MD5哈希值
