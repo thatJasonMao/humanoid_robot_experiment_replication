@@ -1,0 +1,9 @@
+路径初始化时间：2025-01-10 19:58:33
+机器码：DESKTOP-62ICQAM
+受试者中文名：f9c8650b94fc49a4
+受试者英文名：f9c8650b94fc49a4
+设备型号：Z790 D (Gigabyte Technology Co., Ltd.)
+显卡信息：NVIDIA GeForce RTX 4090 D
+处理器信息：Intel(R) Core(TM) i9-14900K
+
+[隐私保护] 受试者姓名已替换为MD5哈希值
