@@ -1,0 +1,9 @@
+路径初始化时间：2025-01-16 14:57:57
+机器码：DESKTOP-H6RDL9K
+受试者中文名：a8d14bf6a8c2f7d5
+受试者英文名：a8d14bf6a8c2f7d5
+设备型号：30GUA03100 (LENOVO)
+显卡信息：NVIDIA GeForce RTX 4080
+处理器信息：13th Gen Intel(R) Core(TM) i7-13700
+
+[隐私保护] 受试者姓名已替换为MD5哈希值
